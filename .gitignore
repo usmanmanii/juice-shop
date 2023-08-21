@@ -35,7 +35,6 @@ frontend/src/**/*.js
 
 # IDEs
 .idea/
-.vscode/
 out/
 *.eml
 *.iml
@@ -64,3 +63,4 @@ config/*.yml
 
 # System Files
 .DS_Store
+config.bat
