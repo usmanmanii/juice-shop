@@ -35,7 +35,6 @@ frontend/src/**/*.js
 
 # IDEs
 .idea/
-.vscode/
 out/
 *.eml
 *.iml
@@ -66,6 +65,5 @@ config/*.yml
 .DS_Store
 
 # env files
-.env
-.env.*
 !.env.example
+config.bat
